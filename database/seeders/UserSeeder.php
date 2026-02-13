@@ -1,0 +1,19 @@
+<?php
+
+namespace Database\Seeders;
+
+use App\Models\User;
+use Illuminate\Database\Seeder;
+
+class UserSeeder extends Seeder
+{
+    /**
+     * Run the database seeds.
+     */
+    public function run(): void
+    {
+        User::factory()->admin()->count(2)->create();
+        User::factory()->organizer()->count(3)->create();
+        User::factory()->count(10)->create();
+    }
+}
